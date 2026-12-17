@@ -1,0 +1,8 @@
+# Видеата и сликите се бинарни: git не смее да ги менува краевите на редовите
+*.avi binary
+*.mp4 binary
+*.png binary
+*.jpg binary
+*.py text eol=lf
+*.csv text eol=lf
+*.md text eol=lf
